@@ -14,6 +14,12 @@ import platon from "../assets/img/nuestros_gatos/Bluey/Camada3/Platon/Platon322.
 import nieve from "../assets/img/nuestros_gatos/Bluey/Camada3/Nieve/nieve28383.jpeg";
 import loki from "../assets/img/nuestros_gatos/Bluey/Camada3/Loki/loki454.jpeg";
 import thor from "../assets/img/nuestros_gatos/Bluey/Camada3/Thor/thor8484.jpeg";
+import yeti from "../assets/img/nuestros_gatos/Bluey/Camada4/Yeti/yeti3.jpeg"
+import perla from "../assets/img/nuestros_gatos/Bluey/Camada4/Perla/perla3.jpeg"
+import coco from "../assets/img/nuestros_gatos/Bluey/Camada4/Coco/coco3.jpeg"
+import shiro from "../assets/img/nuestros_gatos/Bluey/Camada4/Shiro/shiro3.jpeg"
+import pantera from "../assets/img/nuestros_gatos/Bluey/Camada4/Pantera/Pantera123.jpeg"
+import tigre from "../assets/img/nuestros_gatos/Bluey/Camada4/Tigre/Tigre435.jpeg"
 
 export const gatosEuropeo = [
     {
@@ -127,5 +133,47 @@ export const gatosEuropeo = [
         birth: "02/12/2025",
         img: heracles.src,
         alt: "Heracles - Gato persa europeo macho",
-    }
+    },
+    {
+        name: "Yeti",
+        gender: "Macho",
+        birth: "24/08/2026",
+        img: yeti.src,
+        alt: "Yeti - Gato persa europeo macho",
+    },
+    {
+        name: "Perla",
+        gender: "Hembra",
+        birth: "24/08/2026",
+        img: perla.src,
+        alt: "Perla - Gato persa europeo hembra",
+    },
+    {
+        name: "Coco",
+        gender: "Hembra",
+        birth: "24/08/2026",
+        img: coco.src,
+        alt: "Coco - Gato persa europeo hembra",
+    },
+    {
+        name: "Shiro",
+        gender: "Hembra",
+        birth: "24/08/2026",
+        img: shiro.src,
+        alt: "Shiro - Gato persa europeo hembra",
+    },
+    {
+        name: "Pantera",
+        gender: "Hembra",
+        birth: "24/08/2026",
+        img: pantera.src,
+        alt: "Pantera - Gato persa europeo hembra",
+    },
+    {
+        name: "Tigre",
+        gender: "Macho",
+        birth: "24/08/2026",
+        img: tigre.src,
+        alt: "Tigre - Gato persa europeo macho",
+    },
 ];
